@@ -1,0 +1,11 @@
+{
+    "name": "user/pos_restau",
+    "description": "A simple POS for a restaurant.",
+    "type": "project",
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}
